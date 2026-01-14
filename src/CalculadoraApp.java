@@ -79,5 +79,4 @@ void main() {
             System.out.println("--------------------------------------------------------------\n");
         } // Fin del try-catch
     }// Fin del while
-} // Fin del main
-// Fin de la clase CalculadoraApp
+} // Fin de main
